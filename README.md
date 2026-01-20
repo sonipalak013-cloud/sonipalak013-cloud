@@ -1,5 +1,6 @@
 # 💫 About Me:
-I’m currently working on a full-stack MERN app with JWT-based authentication<br>and scalable login flows, while actively learning design principles, Adobe <br>Express workflows, and generative AI applications. I’m looking to collaborate <br>on cloud/data engineering projects, DBMS schema demos, or creative <br>AI-powered workflows, and would love help exploring dashboard analytics<br>and quantitative research simulations. You can ask me about Python, AWS<br>data pipelines, DBMS query design, or how to gamify learning with trivia.<br>Fun fact: I’m into origami, retro game emulation, and crafting metaphors<br>that make tech concepts click!
+I’m currently working on a full-stack MERN application with JWT-based authentication and scalable login flows, while actively learning system design, Adobe Express workflows, and generative AI applications. I’m open to collaborating on cloud or data engineering projects, DBMS schema design, AI-driven workflows, and dashboard analytics. Feel free to ask me about Python, AWS data pipelines, DBMS query optimization, or creative ways to gamify learning.
+Fun fact: I enjoy origami, retro game emulation, and crafting metaphors that make complex tech concepts easy to understand.
 
 
 ## 🌐 Socials:
